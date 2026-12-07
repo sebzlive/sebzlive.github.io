@@ -1,6 +1,6 @@
 # Sebin Siby — Pianist, Backing Singer & Music Producer
 
-Personal portfolio website for Sebin Siby, based in Liverpool, UK.
+Personal portfolio website – Sebin Siby, based in Liverpool, UK.
 
 ## Structure
 
