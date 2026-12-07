@@ -14,13 +14,6 @@ assets/video/           Live performance clips (.mp4)
 .nojekyll               Tells GitHub Pages to serve files as-is
 ```
 
-## Publishing on GitHub Pages
-
-1. Create a public repository named exactly `<github-username>.github.io`.
-2. Upload everything in this folder (keep the folder structure) to the `main` branch.
-3. Go to **Settings → Pages**, set **Source** to "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. The site goes live at `https://<github-username>.github.io` within a minute or two.
-
 ## Changing media
 
 Replace a file in `assets/` with a new one of the same name, or update the
